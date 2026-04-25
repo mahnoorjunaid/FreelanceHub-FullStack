@@ -1,0 +1,268 @@
+{
+  "services": [
+    {
+      "id": "s001",
+      "title": "Professional Logo Design with Brand Identity Package",
+      "category": "Design",
+      "subcategory": "Logo Design",
+      "description": "I will create a stunning, professional logo for your brand. Includes full brand identity package with color palette, typography guide, business card design, and all file formats (AI, EPS, PNG, SVG, PDF). Perfect for startups, small businesses, and personal brands looking for a powerful visual identity.",
+      "price": 149,
+      "deliveryTime": 3,
+      "rating": 4.9,
+      "reviewCount": 312,
+      "seller": {
+        "name": "Ariana Voss",
+        "avatar": "AV",
+        "level": "Top Rated",
+        "country": "Germany",
+        "completedOrders": 1847
+      },
+      "tags": ["logo", "branding", "design", "identity", "visual"],
+      "image": "design",
+      "featured": true,
+      "skills": ["Adobe Illustrator", "Brand Strategy", "Typography"]
+    },
+    {
+      "id": "s002",
+      "title": "Full-Stack Web Application Development (React + Node.js)",
+      "category": "Development",
+      "subcategory": "Web Development",
+      "description": "I will build a complete, production-ready full-stack web application using React.js frontend and Node.js/Express backend with MongoDB or PostgreSQL database. Includes authentication, REST API, responsive design, deployment, and full source code. 30-day post-delivery support included.",
+      "price": 899,
+      "deliveryTime": 14,
+      "rating": 4.8,
+      "reviewCount": 198,
+      "seller": {
+        "name": "Mateo Rivera",
+        "avatar": "MR",
+        "level": "Top Rated",
+        "country": "Colombia",
+        "completedOrders": 423
+      },
+      "tags": ["react", "nodejs", "fullstack", "webapp", "api"],
+      "image": "dev",
+      "featured": true,
+      "skills": ["React.js", "Node.js", "MongoDB", "PostgreSQL"]
+    },
+    {
+      "id": "s003",
+      "title": "SEO Content Writing — Blog Posts & Articles (1500+ words)",
+      "category": "Writing",
+      "subcategory": "Content Writing",
+      "description": "I will write high-quality, SEO-optimized blog posts and articles that rank on Google. Every piece includes thorough keyword research, compelling headlines, natural keyword integration, meta descriptions, and internal linking suggestions. Specializing in tech, finance, health, and lifestyle niches.",
+      "price": 75,
+      "deliveryTime": 2,
+      "rating": 4.7,
+      "reviewCount": 561,
+      "seller": {
+        "name": "Priya Sharma",
+        "avatar": "PS",
+        "level": "Level 2",
+        "country": "India",
+        "completedOrders": 2103
+      },
+      "tags": ["seo", "writing", "content", "blog", "articles"],
+      "image": "writing",
+      "featured": false,
+      "skills": ["SEO Writing", "Keyword Research", "Copywriting"]
+    },
+    {
+      "id": "s004",
+      "title": "Social Media Marketing Strategy & Content Calendar",
+      "category": "Marketing",
+      "subcategory": "Social Media",
+      "description": "I will develop a comprehensive 30-day social media strategy tailored to your brand including platform-specific content calendar, hashtag strategy, posting schedule, competitor analysis, audience targeting guide, and 10 ready-to-post caption templates for Instagram, TikTok, LinkedIn, and Twitter/X.",
+      "price": 249,
+      "deliveryTime": 5,
+      "rating": 4.6,
+      "reviewCount": 287,
+      "seller": {
+        "name": "Jordan Kale",
+        "avatar": "JK",
+        "level": "Top Rated",
+        "country": "USA",
+        "completedOrders": 934
+      },
+      "tags": ["social media", "marketing", "instagram", "strategy", "content"],
+      "image": "marketing",
+      "featured": false,
+      "skills": ["Social Media Strategy", "Content Creation", "Analytics"]
+    },
+    {
+      "id": "s005",
+      "title": "Mobile App UI/UX Design — Figma Prototype & Handoff",
+      "category": "Design",
+      "subcategory": "UI/UX Design",
+      "description": "I will design a beautiful, user-centered mobile app in Figma with full prototype, user flows, component library, and developer handoff package. Covers onboarding, core screens, navigation, micro-interactions, and dark/light mode. Includes 2 rounds of revisions and Figma Dev mode export.",
+      "price": 499,
+      "deliveryTime": 7,
+      "rating": 4.9,
+      "reviewCount": 145,
+      "seller": {
+        "name": "Lena Fischer",
+        "avatar": "LF",
+        "level": "Top Rated",
+        "country": "Austria",
+        "completedOrders": 312
+      },
+      "tags": ["ui", "ux", "figma", "mobile", "prototype"],
+      "image": "design",
+      "featured": true,
+      "skills": ["Figma", "UI Design", "Prototyping", "User Research"]
+    },
+    {
+      "id": "s006",
+      "title": "Professional Video Editing & Color Grading (YouTube/Ads)",
+      "category": "Video",
+      "subcategory": "Video Editing",
+      "description": "I will edit your raw footage into a polished, engaging video with cinematic color grading, smooth transitions, motion graphics, custom lower thirds, sound design, and royalty-free music. Specializing in YouTube content, brand videos, social media ads, and corporate presentations. Up to 10 minutes.",
+      "price": 199,
+      "deliveryTime": 4,
+      "rating": 4.8,
+      "reviewCount": 423,
+      "seller": {
+        "name": "Darius Osei",
+        "avatar": "DO",
+        "level": "Level 2",
+        "country": "Ghana",
+        "completedOrders": 876
+      },
+      "tags": ["video", "editing", "youtube", "color grading", "motion"],
+      "image": "video",
+      "featured": false,
+      "skills": ["Premiere Pro", "After Effects", "DaVinci Resolve"]
+    },
+    {
+      "id": "s007",
+      "title": "Python Data Analysis & Visualization Dashboard",
+      "category": "Development",
+      "subcategory": "Data Science",
+      "description": "I will analyze your dataset and build an interactive dashboard using Python, Pandas, and Plotly/Streamlit. Includes data cleaning, exploratory analysis, statistical insights, custom visualizations, and a deployed web dashboard. Perfect for business intelligence, research, and reporting needs.",
+      "price": 349,
+      "deliveryTime": 6,
+      "rating": 4.7,
+      "reviewCount": 167,
+      "seller": {
+        "name": "Yuki Tanaka",
+        "avatar": "YT",
+        "level": "Top Rated",
+        "country": "Japan",
+        "completedOrders": 289
+      },
+      "tags": ["python", "data", "analytics", "dashboard", "visualization"],
+      "image": "dev",
+      "featured": false,
+      "skills": ["Python", "Pandas", "Plotly", "Machine Learning"]
+    },
+    {
+      "id": "s008",
+      "title": "Voiceover — Professional American English Narration",
+      "category": "Audio",
+      "subcategory": "Voice Acting",
+      "description": "I will record a crisp, professional voiceover in American English for your video, podcast intro, e-learning course, commercial, or audiobook. Recorded in a professional studio with high-end equipment. Includes background noise removal, EQ mastering, and delivery within 24 hours. Up to 500 words.",
+      "price": 89,
+      "deliveryTime": 1,
+      "rating": 5.0,
+      "reviewCount": 732,
+      "seller": {
+        "name": "Marcus Bell",
+        "avatar": "MB",
+        "level": "Top Rated",
+        "country": "USA",
+        "completedOrders": 3412
+      },
+      "tags": ["voiceover", "audio", "narration", "podcast", "elearning"],
+      "image": "audio",
+      "featured": true,
+      "skills": ["Voice Acting", "Audio Mastering", "Narration"]
+    },
+    {
+      "id": "s009",
+      "title": "WordPress Website Design & Development (Custom Theme)",
+      "category": "Development",
+      "subcategory": "WordPress",
+      "description": "I will design and develop a stunning, fully responsive WordPress website with a custom child theme, WooCommerce setup (if needed), SEO optimization, speed optimization, contact forms, Google Analytics integration, and 30-day free support. Includes up to 8 pages and training video.",
+      "price": 399,
+      "deliveryTime": 10,
+      "rating": 4.6,
+      "reviewCount": 534,
+      "seller": {
+        "name": "Sofia Petrov",
+        "avatar": "SP",
+        "level": "Level 2",
+        "country": "Bulgaria",
+        "completedOrders": 1201
+      },
+      "tags": ["wordpress", "website", "woocommerce", "php", "cms"],
+      "image": "dev",
+      "featured": false,
+      "skills": ["WordPress", "PHP", "WooCommerce", "Elementor"]
+    },
+    {
+      "id": "s010",
+      "title": "Business Plan Writing — Investor-Ready with Financial Model",
+      "category": "Business",
+      "subcategory": "Business Planning",
+      "description": "I will write a comprehensive, investor-ready business plan including executive summary, market analysis, competitive landscape, go-to-market strategy, operational plan, 5-year financial projections (P&L, cash flow, balance sheet), and a stunning pitch deck. MBA-level quality for startups and SMEs.",
+      "price": 599,
+      "deliveryTime": 7,
+      "rating": 4.8,
+      "reviewCount": 89,
+      "seller": {
+        "name": "Aisha Mohammed",
+        "avatar": "AM",
+        "level": "Top Rated",
+        "country": "UAE",
+        "completedOrders": 178
+      },
+      "tags": ["business plan", "startup", "investor", "finance", "strategy"],
+      "image": "business",
+      "featured": false,
+      "skills": ["Business Strategy", "Financial Modeling", "Market Research"]
+    },
+    {
+      "id": "s011",
+      "title": "Cybersecurity Audit & Penetration Testing Report",
+      "category": "Development",
+      "subcategory": "Cybersecurity",
+      "description": "I will perform a thorough security audit of your web application or network infrastructure including OWASP Top 10 vulnerability testing, SQL injection, XSS, CSRF testing, authentication bypass attempts, and a detailed remediation report with severity ratings and fix recommendations. Ethical hacking only.",
+      "price": 749,
+      "deliveryTime": 8,
+      "rating": 4.9,
+      "reviewCount": 67,
+      "seller": {
+        "name": "Henrik Larsen",
+        "avatar": "HL",
+        "level": "Top Rated",
+        "country": "Denmark",
+        "completedOrders": 134
+      },
+      "tags": ["security", "penetration testing", "cybersecurity", "audit", "owasp"],
+      "image": "dev",
+      "featured": false,
+      "skills": ["Penetration Testing", "OWASP", "Kali Linux", "Network Security"]
+    },
+    {
+      "id": "s012",
+      "title": "Animated Explainer Video — 60-Second 2D Animation",
+      "category": "Video",
+      "subcategory": "Animation",
+      "description": "I will create a professional 60-second 2D animated explainer video for your product, service, or app. Includes custom character animation, motion graphics, script writing, professional voiceover, background music, and sound effects. Perfect for landing pages, investor pitches, and social media.",
+      "price": 649,
+      "deliveryTime": 12,
+      "rating": 4.8,
+      "reviewCount": 203,
+      "seller": {
+        "name": "Camille Dubois",
+        "avatar": "CD",
+        "level": "Top Rated",
+        "country": "France",
+        "completedOrders": 445
+      },
+      "tags": ["animation", "explainer", "2d", "video", "motion graphics"],
+      "image": "video",
+      "featured": true,
+      "skills": ["After Effects", "Illustrator", "2D Animation", "Storyboarding"]
+    }
+  ]
+}
