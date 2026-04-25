@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreelanceHub — Find World-Class Freelancers</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- ── NAVBAR ─────────────────────────────────────────────────── -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <div class="nav-logo">Freelance<span>Hub</span></div>
+    <div class="nav-links">
+      <div class="nav-link active" data-page="home">Home</div>
+      <div class="nav-link" data-page="services">Browse Services</div>
+      <div class="nav-link" data-page="dashboard">Dashboard</div>
+    </div>
+    <div class="nav-search">
+      <input type="text" id="nav-search-input" placeholder="Search services…" />
+      <span class="nav-search-btn">🔍</span>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-badge" data-nav="dashboard">
+        🔖 Saved
+        <span class="badge-count" id="saved-badge">0</span>
+      </div>
+      <div class="nav-badge" data-nav="dashboard">
+        🚀 Hired
+        <span class="badge-count" id="hired-badge">0</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!--  HOME PAGE                                                   -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<div id="home-page" class="page">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          12,000+ freelancers online now
+        </div>
+        <h1>Find <em>world-class</em> talent for any project</h1>
+        <p>From design to development, writing to marketing — hire vetted freelancers and get your project done right.</p>
+        <div class="hero-search">
+          <input type="text" id="hero-search-input" placeholder="What service are you looking for?" />
+          <select id="hero-category-select">
+            <option value="">All Categories</option>
+            <option value="Design">Design</option>
+            <option value="Development">Development</option>
+            <option value="Writing">Writing</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Video">Video</option>
+            <option value="Audio">Audio</option>
+            <option value="Business">Business</option>
+          </select>
+          <button class="btn btn-primary" id="hero-search-btn">Search</button>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">12K+</div>
+            <div class="hero-stat-label">Active Freelancers</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">98K+</div>
+            <div class="hero-stat-label">Projects Completed</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">4.9★</div>
+            <div class="hero-stat-label">Average Rating</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">24/7</div>
+            <div class="hero-stat-label">Support Available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Strip -->
+  <div class="category-strip">
+    <div class="container">
+      <div class="category-pills" id="category-pills"></div>
+    </div>
+  </div>
+
+  <!-- Featured Services -->
+  <section class="services-section">
+    <div class="container">
+      <div class="featured-label">✦ Featured This Week</div>
+      <div class="section-header">
+        <h2 class="section-title">Top-Rated Services</h2>
+        <button class="btn btn-outline btn-sm" data-nav="services">View All →</button>
+      </div>
+      <!-- Drag & Drop zones -->
+      <div class="drop-zones">
+        <div class="drop-zone drop-zone-save" id="drop-save">
+          <div class="drop-zone-icon">🔖</div>
+          <div class="drop-zone-title">Drop to Save</div>
+          <div class="drop-zone-hint">Drag any service card here to bookmark it</div>
+        </div>
+        <div class="drop-zone drop-zone-hire" id="drop-hire">
+          <div class="drop-zone-icon">🚀</div>
+          <div class="drop-zone-title">Drop to Hire</div>
+          <div class="drop-zone-hint">Drag any service card here to hire instantly</div>
+        </div>
+      </div>
+      <div class="services-grid" id="featured-grid">
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">Freelance<span>Hub</span></div>
+          <p class="footer-desc">The world's leading marketplace for digital services. Quality work, guaranteed.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Categories</div>
+          <div class="footer-links">
+            <span class="footer-link" data-nav="services">Design</span>
+            <span class="footer-link" data-nav="services">Development</span>
+            <span class="footer-link" data-nav="services">Writing</span>
+            <span class="footer-link" data-nav="services">Marketing</span>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Platform</div>
+          <div class="footer-links">
+            <span class="footer-link" data-nav="home">Home</span>
+            <span class="footer-link" data-nav="services">Browse</span>
+            <span class="footer-link" data-nav="dashboard">Dashboard</span>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">About</div>
+          <div class="footer-links">
+            <span class="footer-link">How It Works</span>
+            <span class="footer-link">For Freelancers</span>
+            <span class="footer-link">Trust & Safety</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2025 FreelanceHub. Built with Express.js + Vanilla JS.</div>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /home-page -->
+
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!--  SERVICES PAGE                                               -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<div id="services-page" class="page">
+
+  <div class="category-strip">
+    <div class="container">
+      <div class="category-pills" id="services-category-pills"></div>
+    </div>
+  </div>
+
+  <section class="services-section">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-label">Sort</span>
+          <select class="filter-select" id="filter-sort">
+            <option value="default">Relevance</option>
+            <option value="price_asc">Price: Low → High</option>
+            <option value="price_desc">Price: High → Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="reviews">Most Reviewed</option>
+            <option value="delivery">Fastest Delivery</option>
+          </select>
+        </div>
+        <div class="filter-divider"></div>
+        <div class="filter-group">
+          <span class="filter-label">Category</span>
+          <select class="filter-select" id="filter-category">
+            <option value="all">All</option>
+            <option value="Design">Design</option>
+            <option value="Development">Development</option>
+            <option value="Writing">Writing</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Video">Video</option>
+            <option value="Audio">Audio</option>
+            <option value="Business">Business</option>
+          </select>
+        </div>
+        <div class="filter-divider"></div>
+        <div class="filter-group">
+          <span class="filter-label">Budget</span>
+          <select class="filter-select" id="filter-price">
+            <option value="">Any price</option>
+            <option value="0-100">Under $100</option>
+            <option value="100-300">$100 – $300</option>
+            <option value="300-600">$300 – $600</option>
+            <option value="600-">$600+</option>
+          </select>
+        </div>
+        <div class="filter-divider"></div>
+        <div class="filter-group">
+          <span class="filter-label">Rating</span>
+          <select class="filter-select" id="filter-rating">
+            <option value="">Any rating</option>
+            <option value="4.5">4.5+</option>
+            <option value="4.7">4.7+</option>
+            <option value="4.9">4.9+</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2 class="section-title">Browse Services</h2>
+        <span class="section-count" id="services-count">Loading…</span>
+      </div>
+
+      <!-- Drop zones -->
+      <div class="drop-zones" style="margin-bottom:32px">
+        <div class="drop-zone drop-zone-save" id="drop-save-services">
+          <div class="drop-zone-icon">🔖</div>
+          <div class="drop-zone-title">Drop to Save</div>
+          <div class="drop-zone-hint">Drag a card here</div>
+        </div>
+        <div class="drop-zone drop-zone-hire" id="drop-hire-services">
+          <div class="drop-zone-icon">🚀</div>
+          <div class="drop-zone-title">Drop to Hire</div>
+          <div class="drop-zone-hint">Drag a card here</div>
+        </div>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+      </div>
+
+    </div>
+  </section>
+</div><!-- /services-page -->
+
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!--  DASHBOARD PAGE                                              -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<div id="dashboard-page" class="page">
+  <div class="container">
+    <div class="dashboard-header">
+      <h1 class="dashboard-title">My Dashboard</h1>
+      <p>Track your saved services and active hires.</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="dashboard-stats">
+      <div class="stat-card">
+        <div class="stat-icon">🔖</div>
+        <div class="stat-value" id="stat-saved">0</div>
+        <div class="stat-label">Saved Services</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🚀</div>
+        <div class="stat-value" id="stat-hired">0</div>
+        <div class="stat-label">Hired Services</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">💰</div>
+        <div class="stat-value" id="stat-spent">$0</div>
+        <div class="stat-label">Total Invested</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏷️</div>
+        <div class="stat-value" id="stat-cats">0</div>
+        <div class="stat-label">Categories Available</div>
+      </div>
+    </div>
+
+    <!-- Hired -->
+    <div class="dashboard-section">
+      <div class="dashboard-section-title">🚀 Active Hires</div>
+      <div class="order-list" id="hired-list">
+        <div class="empty-state">
+          <div class="empty-state-icon">🚀</div>
+          <div class="empty-state-text">No hired services yet. Browse and hire a freelancer!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Saved -->
+    <div class="dashboard-section">
+      <div class="dashboard-section-title">🔖 Saved Services</div>
+      <div class="order-list" id="saved-list">
+        <div class="empty-state">
+          <div class="empty-state-icon">🔖</div>
+          <div class="empty-state-text">No saved services yet. Heart a service to save it!</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:32px">
+      <button class="btn btn-primary btn-lg" data-nav="services">Browse More Services →</button>
+    </div>
+  </div>
+</div><!-- /dashboard-page -->
+
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!--  MODALS                                                      -->
+<!-- ════════════════════════════════════════════════════════════ -->
+
+<!-- Detail Modal -->
+<div class="modal-overlay" id="detail-modal">
+  <div class="modal">
+    <button class="modal-close">✕</button>
+    <div id="detail-modal-body">
+      <div class="loading-state"><div class="spinner"></div><p>Loading…</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- Hire Confirmation Modal -->
+<div class="modal-overlay" id="hire-modal">
+  <div class="modal confirm-modal">
+    <button class="modal-close">✕</button>
+    <div class="modal-body" style="text-align:center;padding:36px">
+      <div class="confirm-icon">🚀</div>
+      <h2 class="confirm-title">Hire This Freelancer?</h2>
+      <p class="confirm-desc">You're about to hire this service. Add any specific requirements below.</p>
+      <div class="confirm-service-name" id="hire-service-name"></div>
+      <div style="text-align:left;margin-bottom:8px">
+        <label style="font-size:.8rem;color:var(--text-3);text-transform:uppercase;letter-spacing:.06em">Your Requirements (optional)</label>
+      </div>
+      <textarea class="hire-textarea" id="hire-requirements" placeholder="Describe what you need, any specific details, deadlines, or preferences…"></textarea>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding:12px 16px;background:var(--surface);border-radius:var(--radius);border:1px solid var(--border)">
+        <span style="font-size:.85rem;color:var(--text-2)">Service Price</span>
+        <span style="font-family:var(--font-display);font-size:1.2rem;font-weight:700" id="hire-service-price"></span>
+      </div>
+      <div class="confirm-actions">
+        <button class="btn btn-success btn-full btn-lg" id="confirm-hire-btn">✅ Confirm & Hire</button>
+        <button class="btn btn-outline btn-full" id="cancel-hire-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
